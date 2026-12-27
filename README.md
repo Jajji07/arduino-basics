@@ -1,6 +1,6 @@
 # Arduino basics
 
-Small starter sketches for the Arduino Uno. These are practice examples, not finished projects. They were drafted with AI help and compile for the Uno, but have not been run on hardware yet.
+Small starter sketches for the Arduino Uno. These are practice examples, not finished projects. They compile for the Uno, but have not been run on hardware yet.
 
 | Sketch | Shows | Pins |
 |---|---|---|
